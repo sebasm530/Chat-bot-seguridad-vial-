@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bugha IA</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    background: #f6f8fb;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #fff;
+    border-right: 1px solid #eee;
+    position: fixed;
+    padding: 20px;
+}
+
+.nav-link {
+    color: #6b7280;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+}
+
+.nav-link.active {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* Layout */
+.main {
+    margin-left: 260px;
+    padding: 20px;
+}
+
+.chat-container {
+    display: flex;
+    gap: 20px;
+}
+
+/* Chat Box */
+.chat-box {
+    flex: 1;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+}
+
+/* Header */
+.chat-header {
+    background: linear-gradient(90deg, #9333ea, #ec4899);
+    color: white;
+    padding: 20px;
+    border-radius: 18px 18px 0 0;
+}
+
+/* Messages */
+.chat-body {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.message {
+    background: #f3f4f6;
+    padding: 12px 16px;
+    border-radius: 12px;
+    display: inline-block;
+    max-width: 60%;
+}
+
+.message.bot {
+    background: #eef2ff;
+}
+
+/* Suggestions */
+.suggestions {
+    padding: 10px 20px;
+}
+
+.chip {
+    background: #f3e8ff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Input */
+.chat-input {
+    padding: 15px;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.send-btn {
+    background: #e5e7eb;
+    border-radius: 12px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* Right panel */
+.side-panel {
+    width: 280px;
+}
+
+.panel-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.feature {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h5 class="mb-4">🚗 ExamenVial</h5>
+
+    <a class="nav-link">Inicio</a>
+    <a class="nav-link">Practicar</a>
+    <a class="nav-link">Reconocimiento</a>
+    <a class="nav-link active">Bugha IA</a>
+    <a class="nav-link">Simulador</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <h5>Asistente Bugha</h5>
+    <p class="text-muted">Prepárate para aprobar tu examen teórico</p>
+
+    <div class="chat-container">
+
+        <!-- Chat -->
+        <div class="chat-box">
+
+            <div class="chat-header">
+                <h5>🤖 Bugha IA</h5>
+                <small>Tu asistente de estudio personal</small>
+            </div>
+
+            <div class="chat-body">
+                <div class="message bot" id="responseBox">
+                    Hola, ¿cómo te encuentras hoy? ¿En qué te puedo ayudar? 😊
+                    <div class="text-muted small mt-1">13:22</div>
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <small class="text-muted">Sugerencias rápidas:</small><br><br>
+                <span class="chip">Explícame señales</span>
+                <span class="chip">Hazme un quiz</span>
+                <span class="chip">Simular examen</span>
+                <span class="chip">¿Qué significa cada señal?</span>
+            </div>
+
+            <div class="chat-input">
+                <input id= "input" type="text" placeholder="Escribe tu pregunta...">
+                <div class="send-btn" onclick="sendMessage()">➤</div>
+            </div>
+
+        </div>
+
+        <!-- Right Panel -->
+        <div class="side-panel">
+            <div class="panel-card">
+                <h6>Capacidades de Bugha</h6>
+
+                <div class="feature">
+                    📘 <div><b>Explicaciones claras</b><br><small>Aprende señales</small></div>
+                </div>
+
+                <div class="feature">
+                    ❓ <div><b>Preguntas interactivas</b><br><small>Practica en tiempo real</small></div>
+                </div>
+
+                <div class="feature">
+                    ⚡ <div><b>Dudas al instante</b><br><small>Respuestas rápidas</small></div>
+                </div>
+
+                <div class="feature">
+                    🎯 <div><b>Personalidad única</b><br><small>Aprende divertido</small></div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

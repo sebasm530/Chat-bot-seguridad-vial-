@@ -1,0 +1,91 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de entorno
+.env
+.env.*
+*.local
+
+# Dependencias
+node_modules/
+bower_components/
+
+# Build / output
+dist/
+build/
+out/
+bin/
+obj/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Archivos de paquetes
+*.nupkg
+packages/
+
+# ASP.NET / .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Archivos de base de datos
+*.mdf
+*.ldf
+
+# Archivos de publicación
+publish/
+wwwroot/dist/
+
+# Coverage
+coverage/
+
+# Archivos comprimidos
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Archivos generados
+*.cache
+*.bak
+
+# Certificados
+*.pfx
+*.key
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+ehthumbs.db
+Desktop.ini
